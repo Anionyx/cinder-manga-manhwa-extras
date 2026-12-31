@@ -12,9 +12,9 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-en.comix-v1.6.72.apk",
+          "apkUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-en.comix-v1.6.72.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comix/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-en.comix-v1.6.72.jar"
+          "jarUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-en.comix-v1.6.72.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106072",
@@ -38,9 +38,9 @@
         "name": "MANGA Plus by SHUEISHA",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-all.mangaplus-v1.6.70.apk",
+          "apkUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-all.mangaplus-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangaplus/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-all.mangaplus-v1.6.70.jar"
+          "jarUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-all.mangaplus-v1.6.70.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106070",
@@ -59,9 +59,9 @@
         "name": "Tapas",
         "packageName": "eu.kanade.tachiyomi.extension.en.tapastic",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-en.tapastic-v1.6.6.apk",
+          "apkUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-en.tapastic-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/tapastic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-en.tapastic-v1.6.6.jar"
+          "jarUrl": "https://github.com/Anionyx/cinder-manga-manhwa-extras/releases/download/curated-v1/tachiyomi-en.tapastic-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
