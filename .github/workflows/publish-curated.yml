@@ -1,0 +1,32 @@
+name: Publish three curated extensions
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-curated.yml'
+      - 'curated/publish.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: curated-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish verified upstream assets and patch catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 curated/publish.py
+      - name: Commit corrected catalog
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add curated/index.pb curated/index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Point curated catalog to verified local release assets"
+            git push origin HEAD:main
+          fi
